@@ -1,0 +1,60 @@
+{
+    "hadiths": [
+        {
+            "text": "The Prophet (\ufdfa) said: 'The best of you are those who are best to their families, and I am the best of you to my family.' (Sunan Ibn Majah)",
+            "emotion": "happy"
+        },
+        {
+            "text": "The Prophet (\ufdfa) said: 'Be happy, and hope for what will please you.' (Sahih al-Bukhari)",
+            "emotion": "happy"
+        },
+        {
+            "text": "Allah says: 'So by mercy from Allah, [O Muhammad], you were lenient with them.' (Quran 3:159)",
+            "emotion": "happy"
+        },
+        {
+            "text": "Allah says: 'And whoever fears Allah - He will make for him a way out and will provide for him from where he does not expect.' (Quran 65:2-3)",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet (\ufdfa) said: 'Do not be angry.' (Sahih al-Bukhari)",
+            "emotion": "angry"
+        },
+        {
+            "text": "The Prophet (\ufdfa) said: 'If one of you becomes angry and he is standing, let him sit down.' (Sunan Abi Dawud)",
+            "emotion": "angry"
+        },
+        {
+            "text": "Allah says: 'And those who restrain anger and who pardon the people - and Allah loves the doers of good.' (Quran 3:134)",
+            "emotion": "angry"
+        },
+        {
+            "text": "Allah says: 'Indeed, those who have believed and done righteous deeds - they will have the Gardens of Paradise as lodging.' (Quran 18:107)",
+            "emotion": "happy"
+        },
+        {
+            "text": "The Prophet (\ufdfa) said: 'The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.' (Sahih al-Bukhari)",
+            "emotion": "angry"
+        },
+        {
+            "text": "Allah says: 'And do not despair of relief from Allah. Indeed, no one despairs of relief from Allah except the disbelieving people.' (Quran 12:87)",
+            "emotion": "sad"
+        },
+        {
+            "text": "The Prophet (\ufdfa) said: 'Surprise is from Allah, and haste is from Satan.' (Sunan al-Tirmidhi)",
+            "emotion": "surprise"
+        },
+        {
+            "text": "Allah says: 'Indeed, Allah is with those who fear Him and those who are doers of good.' (Quran 16:128)",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet (\ufdfa) said: 'The most beloved of deeds to Allah are those that are done regularly, even if they are small.' (Sahih al-Bukhari)",
+            "emotion": "neutral"
+        },
+        {
+            "text": "Allah says: 'And when My servants ask you concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.' (Quran 2:186)",
+            "emotion": "happy"
+        }
+    ]
+}

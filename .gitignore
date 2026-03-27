@@ -1,0 +1,22 @@
+# Environment
+.venv/
+.venv-1/
+.venv-2/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Binaries (GitHub limit is 100MB)
+torch_cu121.whl
+*.pth
+*.pdf
+
+# Datasets
+data/fer2013.csv
+data/train/
+data/test/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

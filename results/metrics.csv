@@ -1,0 +1,5 @@
+variant,epoch,train_loss,train_acc,val_acc
+ResNet18 Baseline,1,1.7019,32.51,38.19
+ResNet18 Modified,1,1.7844,44.27,56.3
+MobileNetV2 Baseline,1,1.6838,32.9,33.63
+MobileNetV2 Modified,1,1.9823,27.81,27.03
