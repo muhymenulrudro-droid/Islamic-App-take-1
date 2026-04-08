@@ -1,0 +1,78 @@
+text,hf_emotion,emotion,confidence_score
+"The Prophet (ﷺ) said: 'Make things easy for the people, and do not make it difficult for them, and make them calm and do not repulse them.'",fear,fear,0.598935604095459
+"Allah says: 'O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.'",neutral,neutral,0.7939031720161438
+"The Prophet (ﷺ) said: 'A man said: O Messenger of Allah, advise me! The Prophet said: Do not become angry and furious.' ",anger,angry,0.9791144132614136
+"Allah says: 'And whoever turns away from My remembrance - indeed, he will have a depressed life.'",sadness,sad,0.8423635363578796
+"The Prophet (ﷺ) said: 'There is a disease in every society, and the disease of my Ummah is boasting and show-off.'",disgust,disgust,0.44891616702079773
+"The Prophet (ﷺ) said: 'Surprise is from Allah, and haste is from Satan.'",fear,fear,0.8098491430282593
+"Allah says: 'Indeed, Allah is with those who fear Him and those who are doers of good.'",fear,fear,0.968502938747406
+The Prophet ﷺ said: “Actions are judged by intentions.”,neutral,neutral,0.7380008101463318
+The Prophet ﷺ said: “The best among you are those who have the best manners.”,neutral,neutral,0.7616413831710815
+"The Prophet ﷺ said: “Allah does not look at your appearance or wealth, but at your hearts and actions.”",neutral,neutral,0.7742508053779602
+The Prophet ﷺ said: “Make things easy and do not make them difficult.”,neutral,neutral,0.8516358733177185
+"The Prophet ﷺ said: “The strong person is not the one who overcomes others, but the one who controls himself when angry.”",anger,angry,0.9290244579315186
+The Prophet ﷺ said: “A believer is not one who eats his fill while his neighbor goes hungry.”,disgust,disgust,0.4733036160469055
+The Prophet ﷺ said: “None of you truly believes until he loves for his brother what he loves for himself.”,neutral,neutral,0.4759860038757324
+The Prophet ﷺ said: “Whoever believes in Allah and the Last Day should speak good or remain silent.”,neutral,neutral,0.3026644289493561
+The Prophet ﷺ said: “The best of people are those who are most beneficial to others.”,neutral,neutral,0.6850548386573792
+The Prophet ﷺ said: “Smiling in the face of your brother is charity.”,disgust,disgust,0.6894316673278809
+The Prophet ﷺ said: “Every act of kindness is charity.”,neutral,neutral,0.46789872646331787
+"The Prophet ﷺ said: “The most beloved deeds to Allah are those that are consistent, even if small.”",neutral,neutral,0.8638902902603149
+The Prophet ﷺ said: “Seek knowledge from the cradle to the grave.”,disgust,disgust,0.49662670493125916
+The Prophet ﷺ said: “The best charity is that given in secret.”,neutral,neutral,0.6890382170677185
+The Prophet ﷺ said: “A good word is charity.”,neutral,neutral,0.5607236623764038
+The Prophet ﷺ said: “Cleanliness is half of faith.”,neutral,neutral,0.5696136951446533
+The Prophet ﷺ said: “The supplication is the essence of worship.”,disgust,disgust,0.4741577208042145
+The Prophet ﷺ said: “He who does not thank people does not thank Allah.”,disgust,disgust,0.4022938013076782
+The Prophet ﷺ said: “Modesty is part of faith.”,neutral,neutral,0.6881415843963623
+The Prophet ﷺ said: “The best of you are those who are best to their families.”,neutral,neutral,0.8190240263938904
+The Prophet ﷺ said: “Feed the hungry and spread peace.”,neutral,neutral,0.5961405038833618
+"The Prophet ﷺ said: “Give gifts, and you will love one another.”",neutral,neutral,0.5124363303184509
+The Prophet ﷺ said: “The merciful are shown mercy by the Most Merciful.”,joy,happy,0.5898594260215759
+"The Prophet ﷺ said: “Beware of suspicion, for it is the worst of false tales.”",fear,fear,0.825357973575592
+The Prophet ﷺ said: “A Muslim is the one from whose tongue and hand others are safe.”,neutral,neutral,0.7917892336845398
+The Prophet ﷺ said: “The world is a prison for the believer and a paradise for the disbeliever.”,disgust,disgust,0.7847757339477539
+"The Prophet ﷺ said: “Richness is not having many possessions, but richness is being content.”",neutral,neutral,0.862139880657196
+"The Prophet ﷺ said: “Whoever treads a path seeking knowledge, Allah will make easy for him a path to Paradise.”",neutral,neutral,0.8640251159667969
+The Prophet ﷺ said: “The best among you are those who learn the Qur’an and teach it.”,neutral,neutral,0.7718315720558167
+The Prophet ﷺ said: “The most complete of the believers in faith are those with the best character.”,neutral,neutral,0.8700742721557617
+The Prophet ﷺ said: “Avoid anger.”,anger,angry,0.8490108847618103
+The Prophet ﷺ said: “Facilitate things and do not make them difficult.”,neutral,neutral,0.6192831993103027
+The Prophet ﷺ said: “Allah is gentle and loves gentleness.”,neutral,neutral,0.47425293922424316
+"The Prophet ﷺ said: “When Allah loves a servant, He calls Jibreel.”",disgust,disgust,0.4991569519042969
+The Prophet ﷺ said: “The one who repents from sin is like one who did not sin.”,disgust,disgust,0.5740790963172913
+"The Prophet ﷺ said: “Beware of oppression, for oppression will be darkness on the Day of Judgment.”",fear,fear,0.8885435461997986
+The Prophet ﷺ said: “Fear Allah wherever you are.”,fear,fear,0.9738246202468872
+The Prophet ﷺ said: “Follow up a bad deed with a good one; it will erase it.”,neutral,neutral,0.4695511758327484
+The Prophet ﷺ said: “Treat people with good character.”,disgust,disgust,0.5011783838272095
+The Prophet ﷺ said: “The best jihad is a word of truth before a tyrant ruler.”,neutral,neutral,0.7893479466438293
+The Prophet ﷺ said: “He who is not merciful to others will not be shown mercy.”,disgust,disgust,0.49091532826423645
+The Prophet ﷺ said: “The believer is friendly and approachable.”,neutral,neutral,0.6032225489616394
+The Prophet ﷺ said: “Exchange greetings of peace among yourselves.”,neutral,neutral,0.8030802607536316
+The Prophet ﷺ said: “None of you should belittle any good deed.”,disgust,disgust,0.7260321974754333
+The Prophet ﷺ said: “Guard your tongue.”,neutral,neutral,0.5418930053710938
+The Prophet ﷺ said: “Part of the perfection of one’s Islam is leaving what does not concern him.”,neutral,neutral,0.6043601036071777
+The Prophet ﷺ said: “Do not envy one another.”,disgust,disgust,0.47900131344795227
+The Prophet ﷺ said: “Do not hate one another.”,disgust,disgust,0.5203180313110352
+The Prophet ﷺ said: “Be servants of Allah as brothers.”,neutral,neutral,0.5031989216804504
+The Prophet ﷺ said: “Help your brother whether he is an oppressor or oppressed.”,disgust,disgust,0.3524952828884125
+The Prophet ﷺ said: “The best of you are those who feed others.”,neutral,neutral,0.6569703221321106
+"The Prophet ﷺ said: “Spread peace, you will enter Paradise.”",neutral,neutral,0.881877064704895
+The Prophet ﷺ said: “The most beloved people to Allah are those who are most beneficial.”,neutral,neutral,0.670834481716156
+"The Prophet ﷺ said: “Whoever removes a hardship of a believer, Allah will remove his hardship.”",neutral,neutral,0.8870148062705994
+The Prophet ﷺ said: “Allah helps the servant as long as the servant helps his brother.”,disgust,disgust,0.44398263096809387
+The Prophet ﷺ said: “The one who guides to good has a reward like the one who does it.”,neutral,neutral,0.8292701244354248
+The Prophet ﷺ said: “A kind word and forgiveness are better than charity followed by harm.”,neutral,neutral,0.5380368232727051
+The Prophet ﷺ said: “The upper hand is better than the lower hand.”,neutral,neutral,0.7564289569854736
+"The Prophet ﷺ said: “Whoever is patient, Allah will make him patient.”",neutral,neutral,0.871991753578186
+The Prophet ﷺ said: “No one is given a gift better than patience.”,neutral,neutral,0.8691924214363098
+"The Prophet ﷺ said: “Beware of the Hellfire, even with half a date.”",fear,fear,0.9102225303649902
+The Prophet ﷺ said: “The best wealth is the wealth of the soul.”,neutral,neutral,0.7172636985778809
+The Prophet ﷺ said: “Whoever does not show mercy will not be shown mercy.”,disgust,disgust,0.44558078050613403
+The Prophet ﷺ said: “Religion is sincerity.”,neutral,neutral,0.5950378775596619
+The Prophet ﷺ said: “The believer does not insult others.”,disgust,disgust,0.47911304235458374
+The Prophet ﷺ said: “The believer is not a curser.”,neutral,neutral,0.49674102663993835
+The Prophet ﷺ said: “The believer is not obscene.”,disgust,disgust,0.9750276207923889
+The Prophet ﷺ said: “The believer is not harsh.”,disgust,disgust,0.6481731534004211
+The Prophet ﷺ said: “The best among you in Islam are those best in character.”,neutral,neutral,0.8238673806190491
+"The Prophet ﷺ said: “Whoever draws close to Allah by a handspan, Allah draws close to him by an arm’s length.”",neutral,neutral,0.4386652112007141

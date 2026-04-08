@@ -38,7 +38,7 @@ def load_islamic_data(json_path='data/islamic_dataset.json'):
     Returns:
         dict: Islamic data.
     """
-    with open(json_path, 'r') as f:
+    with open(json_path, 'r', encoding='utf-8') as f:
         data = json.load(f)
     return data
 

@@ -1,11 +1,11 @@
 {
     "hadiths": [
         {
-            "text": "The Prophet (\ufdfa) said: 'The best of you are those who are best to their families, and I am the best of you to my family.' (Sunan Ibn Majah)",
+            "text": "The Prophet (ﷺ) said: 'The best of you are those who are best to their families, and I am the best of you to my family.' (Sunan Ibn Majah)",
             "emotion": "happy"
         },
         {
-            "text": "The Prophet (\ufdfa) said: 'Be happy, and hope for what will please you.' (Sahih al-Bukhari)",
+            "text": "The Prophet (ﷺ) said: 'Be happy, and hope for what will please you.' (Sahih al-Bukhari)",
             "emotion": "happy"
         },
         {
@@ -17,11 +17,11 @@
             "emotion": "fear"
         },
         {
-            "text": "The Prophet (\ufdfa) said: 'Do not be angry.' (Sahih al-Bukhari)",
+            "text": "The Prophet (ﷺ) said: 'Do not be angry.' (Sahih al-Bukhari)",
             "emotion": "angry"
         },
         {
-            "text": "The Prophet (\ufdfa) said: 'If one of you becomes angry and he is standing, let him sit down.' (Sunan Abi Dawud)",
+            "text": "The Prophet (ﷺ) said: 'If one of you becomes angry and he is standing, let him sit down.' (Sunan Abi Dawud)",
             "emotion": "angry"
         },
         {
@@ -33,7 +33,7 @@
             "emotion": "happy"
         },
         {
-            "text": "The Prophet (\ufdfa) said: 'The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.' (Sahih al-Bukhari)",
+            "text": "The Prophet (ﷺ) said: 'The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.' (Sahih al-Bukhari)",
             "emotion": "angry"
         },
         {
@@ -41,7 +41,7 @@
             "emotion": "sad"
         },
         {
-            "text": "The Prophet (\ufdfa) said: 'Surprise is from Allah, and haste is from Satan.' (Sunan al-Tirmidhi)",
+            "text": "The Prophet (ﷺ) said: 'Surprise is from Allah, and haste is from Satan.' (Sunan al-Tirmidhi)",
             "emotion": "surprise"
         },
         {
@@ -49,12 +49,320 @@
             "emotion": "fear"
         },
         {
-            "text": "The Prophet (\ufdfa) said: 'The most beloved of deeds to Allah are those that are done regularly, even if they are small.' (Sahih al-Bukhari)",
+            "text": "The Prophet (ﷺ) said: 'The most beloved of deeds to Allah are those that are done regularly, even if they are small.' (Sahih al-Bukhari)",
             "emotion": "neutral"
         },
         {
             "text": "Allah says: 'And when My servants ask you concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.' (Quran 2:186)",
             "emotion": "happy"
+        },
+        {
+            "text": "The Prophet (ﷺ) said: 'Make things easy for the people, and do not make it difficult for them, and make them calm and do not repulse them.'",
+            "emotion": "fear"
+        },
+        {
+            "text": "Allah says: 'O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.'",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet (ﷺ) said: 'A man said: O Messenger of Allah, advise me! The Prophet said: Do not become angry and furious.'",
+            "emotion": "angry"
+        },
+        {
+            "text": "Allah says: 'And whoever turns away from My remembrance - indeed, he will have a depressed life.'",
+            "emotion": "sad"
+        },
+        {
+            "text": "The Prophet (ﷺ) said: 'There is a disease in every society, and the disease of my Ummah is boasting and show-off.'",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet (ﷺ) said: 'Surprise is from Allah, and haste is from Satan.'",
+            "emotion": "fear"
+        },
+        {
+            "text": "Allah says: 'Indeed, Allah is with those who fear Him and those who are doers of good.'",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Actions are judged by intentions.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best among you are those who have the best manners.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Allah does not look at your appearance or wealth, but at your hearts and actions.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Make things easy and do not make them difficult.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The strong person is not the one who overcomes others, but the one who controls himself when angry.”",
+            "emotion": "angry"
+        },
+        {
+            "text": "The Prophet ﷺ said: “A believer is not one who eats his fill while his neighbor goes hungry.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “None of you truly believes until he loves for his brother what he loves for himself.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Whoever believes in Allah and the Last Day should speak good or remain silent.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best of people are those who are most beneficial to others.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Smiling in the face of your brother is charity.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Every act of kindness is charity.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The most beloved deeds to Allah are those that are consistent, even if small.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Seek knowledge from the cradle to the grave.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best charity is that given in secret.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “A good word is charity.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Cleanliness is half of faith.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The supplication is the essence of worship.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “He who does not thank people does not thank Allah.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Modesty is part of faith.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best of you are those who are best to their families.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Feed the hungry and spread peace.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Give gifts, and you will love one another.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The merciful are shown mercy by the Most Merciful.”",
+            "emotion": "happy"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Beware of suspicion, for it is the worst of false tales.”",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet ﷺ said: “A Muslim is the one from whose tongue and hand others are safe.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The world is a prison for the believer and a paradise for the disbeliever.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Richness is not having many possessions, but richness is being content.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Whoever treads a path seeking knowledge, Allah will make easy for him a path to Paradise.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best among you are those who learn the Qur’an and teach it.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The most complete of the believers in faith are those with the best character.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Avoid anger.”",
+            "emotion": "angry"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Facilitate things and do not make them difficult.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Allah is gentle and loves gentleness.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “When Allah loves a servant, He calls Jibreel.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The one who repents from sin is like one who did not sin.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Beware of oppression, for oppression will be darkness on the Day of Judgment.”",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Fear Allah wherever you are.”",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Follow up a bad deed with a good one; it will erase it.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Treat people with good character.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best jihad is a word of truth before a tyrant ruler.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “He who is not merciful to others will not be shown mercy.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The believer is friendly and approachable.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Exchange greetings of peace among yourselves.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “None of you should belittle any good deed.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Guard your tongue.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Part of the perfection of one’s Islam is leaving what does not concern him.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Do not envy one another.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Do not hate one another.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Be servants of Allah as brothers.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Help your brother whether he is an oppressor or oppressed.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best of you are those who feed others.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Spread peace, you will enter Paradise.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The most beloved people to Allah are those who are most beneficial.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Whoever removes a hardship of a believer, Allah will remove his hardship.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Allah helps the servant as long as the servant helps his brother.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The one who guides to good has a reward like the one who does it.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “A kind word and forgiveness are better than charity followed by harm.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The upper hand is better than the lower hand.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Whoever is patient, Allah will make him patient.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “No one is given a gift better than patience.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Beware of the Hellfire, even with half a date.”",
+            "emotion": "fear"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best wealth is the wealth of the soul.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Whoever does not show mercy will not be shown mercy.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Religion is sincerity.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The believer does not insult others.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The believer is not a curser.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The believer is not obscene.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The believer is not harsh.”",
+            "emotion": "disgust"
+        },
+        {
+            "text": "The Prophet ﷺ said: “The best among you in Islam are those best in character.”",
+            "emotion": "neutral"
+        },
+        {
+            "text": "The Prophet ﷺ said: “Whoever draws close to Allah by a handspan, Allah draws close to him by an arm’s length.”",
+            "emotion": "neutral"
         }
     ]
 }

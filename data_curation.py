@@ -8,18 +8,58 @@ import json
 def download_fer2013():
     """
     Downloads the FER-2013 dataset CSV from a public repository.
+    Tries multiple methods (Kaggle API, mirror URLs) for better reproducibility.
     """
-    url = 'https://raw.githubusercontent.com/iamrishab/FER-2013/master/fer2013.csv'
+    csv_path = 'data/fer2013.csv'
+    train_dir = 'data/train'
+    test_dir = 'data/test'
+
+    # Skip if processed image folders already exist
+    if os.path.exists(train_dir) and os.path.exists(test_dir):
+        print("Image dataset (folders) already exist. Skipping download.")
+        return
+
+    # Skip if CSV exists
+    if os.path.exists(csv_path):
+        print(f"Dataset '{csv_path}' already exists. Skipping download.")
+        return
+
+    # Method 1: Kaggle API (Recommended if user has API key)
     try:
-        print("Downloading FER-2013 dataset...")
-        response = requests.get(url)
-        response.raise_for_status()
-        with open('data/fer2013.csv', 'wb') as f:
-            f.write(response.content)
-        print("Download complete.")
+        import kaggle
+        print("Dataset missing. Attempting to download via Kaggle API...")
+        kaggle.api.authenticate()
+        kaggle.api.dataset_download_files('msambare/fer2013', path='data', unzip=True)
+        # Kaggle might extract to 'fer2013.csv' or other folders, adjust if needed
+        # We also need 'challenges-in-representation-learning-facial-expression-recognition-challenge'
+        # for exactly fer2013.csv format sometimes
+        print("Kaggle download successful.")
+        return
     except Exception as e:
-        print(f"Error downloading dataset: {e}")
-        print("Please download manually from https://www.kaggle.com/datasets/msambare/fer2013")
+        print(f"Kaggle API method failed or not configured: {e}")
+
+    # Method 2: Public Mirror URLs
+    mirrors = [
+        'https://raw.githubusercontent.com/Anand987/FER2013/master/fer2013.csv',
+        'https://raw.githubusercontent.com/iamrishab/FER-2013/master/fer2013.csv'  # Original, if it returns
+    ]
+
+    for url in mirrors:
+        try:
+            print(f"Attempting download from: {url}")
+            response = requests.get(url, timeout=10)
+            response.raise_for_status()
+            with open(csv_path, 'wb') as f:
+                f.write(response.content)
+            print("Download successful.")
+            return
+        except Exception as e:
+            print(f"Mirror failed ({url}): {e}")
+
+    print("\n[CRITICAL ERROR] Failed to download dataset automatically.")
+    print("Please download manually:")
+    print("1. Visit: https://www.kaggle.com/datasets/msambare/fer2013")
+    print("2. Download 'fer2013.csv' and place it in the 'data/' folder.")
 
 def process_fer2013():
     """
