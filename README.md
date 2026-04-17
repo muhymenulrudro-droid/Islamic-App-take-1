@@ -75,6 +75,12 @@ python real_time_inference.py
 ```
 Opens webcam, detects face, predicts emotion, displays Islamic reminder. Press `q` to quit.
 
+### Optional: Browser-based Gradio Demo
+```bash
+python gradio_demo.py
+```
+Launches a browser-based webcam demo using Gradio. Allow webcam access and the app will display the detected emotion along with a matching Hadith or verse.
+
 ---
 
 ## Output Artifacts
